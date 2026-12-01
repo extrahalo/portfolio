@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Предложение для Investlink</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  @page { size: A4; margin: 0; }
+  :root { --ink:#0d0d0d; --paper:#f4f1ea; --muted:#77736b; --acc:#ff5a1f; --line:#ddd8cd; }
+  * { box-sizing:border-box; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:9.6pt/1.45 Manrope, -apple-system, Arial, sans-serif; }
+  a { color:inherit; text-decoration:none; }
+  .page { width:210mm; height:297mm; overflow:hidden; position:relative; }
+  .page + .page { break-before:page; }
+  .pad { padding:12mm 14mm 0; }
+  .kicker { font-size:7.8pt; letter-spacing:.18em; text-transform:uppercase; }
+  h1 { font-size:40pt; line-height:.96; font-weight:800; margin:6px 0 10px; letter-spacing:-1.4px; }
+  h2 { font-size:16pt; font-weight:800; letter-spacing:-.4px; margin:0 0 8px; }
+  h2 em, h1 em { font-style:normal; color:var(--acc); }
+  p { margin:0 0 7px; }
+
+  .cover { position:relative; height:150mm; background:#111 url(img/investlink/f1.jpg) center/cover; color:#fff; }
+  .cover::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,.25), rgba(0,0,0,.05) 40%, rgba(0,0,0,.9)); }
+  .cover .in { position:absolute; z-index:1; left:14mm; right:14mm; bottom:12mm; }
+  .cover p { max-width:130mm; font-size:10.5pt; opacity:.92; }
+  .tag { display:inline-block; background:var(--acc); color:#fff; font-weight:800; font-size:7.5pt; padding:3px 8px; border-radius:99px; letter-spacing:.08em; }
+
+  .saw { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .facts { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin:6mm 0 0; }
+  .fact { border-top:3px solid var(--acc); padding-top:5px; font-size:8.4pt; color:#333; }
+  .fact b { display:block; font-size:12.5pt; color:var(--ink); line-height:1.1; margin-bottom:2px; }
+  .quote { background:var(--ink); color:#fff; border-radius:6px; padding:6mm 7mm; margin-top:6mm; font-size:11pt; line-height:1.4; }
+  .quote em { color:var(--acc); font-style:normal; font-weight:800; }
+
+  .offer { display:grid; grid-template-columns:repeat(2,1fr); gap:10px 14px; }
+  .o { border-top:1px solid var(--line); padding-top:7px; }
+  .o .n { color:var(--acc); font-weight:800; font-size:8pt; letter-spacing:.1em; }
+  .o b { display:block; font-size:11pt; margin:2px 0 3px; }
+  .o small { display:block; color:var(--muted); font-size:8pt; margin-top:3px; }
+  .frames { display:grid; grid-template-columns:1.6fr 1.6fr 0.9fr; gap:8px; margin:5mm 0 2mm; }
+  .frames figure { margin:0; }
+  .frames img { width:100%; height:44mm; object-fit:cover; border-radius:4px; display:block; background:#ddd; }
+  .frames figcaption { font-size:7.6pt; color:var(--muted); margin-top:3px; }
+
+  .pk { display:grid; grid-template-columns:repeat(3,1fr); gap:10px; }
+  .p { background:#fff; border-radius:6px; padding:6mm 5mm; }
+  .p.hl { background:var(--ink); color:#fff; }
+  .p h3 { margin:0 0 2px; font-size:13pt; }
+  .p .s { font-size:8pt; color:var(--muted); margin-bottom:6px; }
+  .p.hl .s { color:#bbb; }
+  ul { margin:0; padding:0; list-style:none; }
+  li { padding:3px 0; border-bottom:1px solid var(--line); font-size:8.8pt; }
+  .p.hl li { border-color:#333; }
+  li::before { content:"—"; color:var(--acc); margin-right:6px; font-weight:800; }
+  .price { margin-top:7px; font-weight:800; font-size:9pt; }
+
+  .steps { display:grid; grid-template-columns:repeat(5,1fr); gap:9px; }
+  .step .n { font-size:18pt; font-weight:800; color:var(--acc); line-height:1; }
+  .step b { display:block; font-size:9.6pt; margin:3px 0 2px; }
+  .step { font-size:8.3pt; color:#333; }
+  .works { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .w img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:4px; display:block; }
+  .w b { display:block; font-size:8.8pt; margin-top:3px; }
+  .w small { color:var(--acc); font-size:7.6pt; font-weight:800; }
+  .note { font-size:8.2pt; color:var(--muted); border-left:3px solid var(--acc); padding-left:8px; margin-top:6mm; }
+  .next { background:var(--acc); color:#fff; border-radius:6px; padding:6mm 7mm; margin-top:6mm; }
+  .next b { font-size:13pt; display:block; margin-bottom:3px; }
+</style>
+</head>
+<body>
+
+<!-- 1 -->
+<section class="page">
+  <div class="cover"><div class="in">
+    <span class="tag">КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ</span>
+    <h1>Investlink:<br>сложный продукт —<br><em>простым видео</em></h1>
+    <p>Видео и AI-контент, которые объясняют акции США, IPO и AI-стратегии так, чтобы человек в Казахстане и Центральной Азии понял, поверил и открыл счёт.</p>
+  </div></div>
+
+  <div class="pad">
+    <h2>Что мы <em>увидели</em></h2>
+    <div class="saw">
+      <p>У Investlink сильная база: лицензия AFSA, американский брокер под надзором SEC и FINRA, страхование счетов, публикации в Nasdaq и Yahoo Finance, четыре отраслевые награды. И широкая линейка продуктов: AI-агенты, IPO до начала торгов, готовые стратегии, проверка халяльности.</p>
+      <p>Но всё это сложно. Обычному человеку трудно понять, что такое опцион, как попасть в IPO и почему деньги в безопасности. Сайт и приложение отвечают на эти вопросы текстом. Мы предлагаем отвечать короткими понятными роликами, которые хочется досмотреть и переслать.</p>
+    </div>
+    <div class="facts">
+      <div class="fact"><b>Доверие</b>Регуляторы и страховка — главный довод. Его нужно показать, а не перечислить.</div>
+      <div class="fact"><b>Сложность</b>Акции, ETF, опционы, IPO — каждому продукту нужно своё объяснение.</div>
+      <div class="fact"><b>AI — новинка</b>AI-агенты и сигналы — сильный повод для отдельной кампании.</div>
+      <div class="fact"><b>Регион</b>Казахский и русский языки, халяльная аудитория Центральной Азии.</div>
+    </div>
+    <div class="quote">Наша задача — чтобы человек за <em>30 секунд</em> понял продукт и за <em>3 касания</em> дошёл до открытия счёта.</div>
+  </div>
+</section>
+
+<!-- 2 -->
+<section class="page">
+  <div class="pad">
+    <h2>Что <em>предлагаем</em></h2>
+    <div class="offer">
+      <div class="o"><span class="n">01 · ИМИДЖ</span><b>Бренд-ролик «Мир рынков — в вашем телефоне»</b>Американская инфраструктура и казахстанская лицензия в одной истории. Версии 60, 30 и 15 секунд для YouTube, ТВ и соцсетей.</div>
+      <div class="o"><span class="n">02 · ПРОДУКТЫ</span><b>Серия «Просто о сложном»</b>Короткие ролики по каждому продукту: акции, ETF, опционы, IPO, начисления, готовые стратегии. Единый стиль, по 30–45 секунд.</div>
+      <div class="o"><span class="n">03 · AI-АГЕНТЫ</span><b>Запуск Investlink AI</b>Отдельная кампания для новинки: сделки Конгресса, хайп на Reddit, выбор аналитиков — показываем, как AI собирает сигналы за человека.</div>
+      <div class="o"><span class="n">04 · AI-ВЕДУЩИЙ</span><b>Своё лицо бренда</b>Синтетический ведущий на казахском и русском для еженедельных разборов: «что покупают гуру», новые IPO, итоги недели. Без съёмочных дней.</div>
+      <div class="o"><span class="n">05 · ХАЛЯЛЬ</span><b>Кампания «Инвестиции по совести»</b>Тёплые семейные истории о халяльном инвестировании для аудитории Казахстана и Центральной Азии.</div>
+      <div class="o"><span class="n">06 · ПЕРФОРМАНС</span><b>Креативы на установки приложения</b>10–20 вариантов под A/B-тесты в форматах 9:16, 1:1 и 16:9, обновление по результатам.<small>Плюс лендинги под каждую кампанию, если нужно.</small></div>
+    </div>
+
+    <div class="frames">
+      <figure><img src="img/investlink/f2.jpg" alt=""><figcaption>Концепт: «IPO до начала торгов»</figcaption></figure>
+      <figure><img src="img/investlink/f3.jpg" alt=""><figcaption>Концепт: «Инвестиции по совести»</figcaption></figure>
+      <figure><img src="img/investlink/f4.jpg" alt=""><figcaption>Концепт: AI-ведущий, 9:16</figcaption></figure>
+    </div>
+    <p style="font-size:7.8pt;color:var(--muted)">Кадры сгенерированы специально для этого предложения и показывают возможную подачу. Финальный стиль утверждаем вместе.</p>
+
+    <h2 style="margin-top:5mm">Форматы <em>работы</em></h2>
+    <div class="pk">
+      <div class="p"><h3>Старт</h3><div class="s">Попробовать вместе</div>
+        <ul><li>1 бренд-ролик или запуск AI-агентов</li><li>Версии 30 и 15 секунд</li><li>Вертикальный и горизонтальный формат</li><li>Казахский и русский</li></ul>
+        <div class="price">Стоимость — после брифа</div></div>
+      <div class="p hl"><h3>Кампания</h3><div class="s">Рекомендуем</div>
+        <ul><li>Бренд-ролик + 6 роликов о продуктах</li><li>Пакет креативов под A/B-тесты</li><li>Все форматы площадок</li><li>Казахский, русский, английский</li></ul>
+        <div class="price">Стоимость — после брифа</div></div>
+      <div class="p"><h3>Постоянно</h3><div class="s">Контент каждый месяц</div>
+        <ul><li>AI-ведущий: еженедельные разборы</li><li>Обновление креативов по результатам</li><li>Ролики к новым IPO и продуктам</li><li>Один контакт, фиксированный ритм</li></ul>
+        <div class="price">Стоимость — после брифа</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 -->
+<section class="page">
+  <div class="pad">
+    <h2>Как мы <em>работаем</em></h2>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><b>Бриф</b>30 минут: цели, аудитория, KPI, что уже было.</div>
+      <div class="step"><div class="n">02</div><b>Скелет</b>Одна страница: идея, структура, ключевые фразы. Утверждаете до производства.</div>
+      <div class="step"><div class="n">03</div><b>Образ</b>Герои, места, стиль. Одни и те же в каждом ролике.</div>
+      <div class="step"><div class="n">04</div><b>Производство</b>Кадры, анимация, голос, музыка, монтаж, цвет.</div>
+      <div class="step"><div class="n">05</div><b>Сдача</b>Все форматы и языки, максимальное качество.</div>
+    </div>
+    <div class="note">Финансовая реклама — зона ответственности. Каждый текст согласуем с вашим комплаенсом до производства, в каждом ролике есть дисклеймер о рисках, мы не обещаем доходность и не используем лица реальных людей без разрешения.</div>
+
+    <h2 style="margin-top:8mm">Наши <em>работы</em></h2>
+    <div class="works">
+      <a class="w" href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/showreel-crop.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
+      <a class="w" href="https://www.youtube.com/watch?v=jt35L7mphVM"><img src="img/r_S05_K01_drop-pod.jpg" alt=""><b>RESTORED, sci-fi фильм</b><small>Смотреть →</small></a>
+      <a class="w" href="https://www.youtube.com/watch?v=p4XkdKu3bMo"><img src="img/made-for-you.jpg" alt=""><b>«Сделано для тебя»</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>Сайт + 7 корпоративных фильмов</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><b>3D-фильм для промышленной компании</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>AI-персонажи для рекламы</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/family-archive-film"><img src="img/family-archive-film.jpg" alt=""><b>Семейный фильм</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/alaber"><img src="img/alaber.jpg" alt=""><b>Интернет-магазин</b><small>Смотреть →</small></a>
+    </div>
+
+    <div class="next"><b>Следующий шаг</b>Короткий бриф на 30 минут. После него пришлём скелет первой кампании, концепт-кадры в вашем стиле и смету.</div>
+  </div>
+</section>
+
+</body>
+</html>
