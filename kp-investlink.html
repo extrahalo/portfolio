@@ -175,6 +175,64 @@
   .ins4 { grid-template-columns:1fr 1fr; }
   @media screen { .world div { font-size:15px; } .world b { font-size:30px; } .world i { font-size:12px; } }
   @media screen and (max-width:760px) { .world { grid-template-columns:1fr 1fr !important; } }
+
+  /* v-audit */
+  .cover { background-position: 70% center; }
+  .cover .in p { max-width:112mm; }
+  .hyp { display:grid; grid-template-columns:1fr 1fr; gap:12px 18px; }
+  .hyp div { background:#fff; border-radius:6px; padding:5mm; font-size:9.2pt; color:#333; }
+  .hyp b { display:block; font-size:12pt; color:var(--ink); margin-bottom:4px; line-height:1.2; }
+  .hyp i { display:block; font-style:normal; color:var(--acc); font-weight:600; margin-top:5px; font-size:8.4pt; }
+  .intro { font-size:10.5pt; max-width:160mm; margin-bottom:6mm; color:#333; }
+  .pri { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
+  .pc { background:#fff; border-radius:6px; padding:5mm 4.5mm; display:flex; flex-direction:column; font-size:8.6pt; color:#333; }
+  .pc .lbl { font-size:7.5pt; font-weight:800; letter-spacing:.08em; color:var(--acc); }
+  .pc h3 { font-size:12.5pt; line-height:1.15; margin:3px 0 6px; color:var(--ink); min-height:2.3em; }
+  .pc .wd { background:var(--ink); color:#ddd; border-radius:5px; padding:3.5mm; margin-bottom:5px; }
+  .pc .wd .h { font-size:7pt; letter-spacing:.1em; color:var(--acc); font-weight:800; margin-bottom:3px; }
+  .pc .wd div { padding:3px 0; border-top:1px solid #333; font-size:8pt; line-height:1.3; }
+  .pc .wd div:first-of-type { border-top:0; }
+  .pc .wd b { color:#fff; font-size:11pt; margin-right:3px; }
+  .pc .wd s { text-decoration:none; color:#999; font-size:7pt; display:block; }
+  .pc ul { margin:3px 0 0; }
+  .pc li { font-size:8.4pt; padding:2px 0; }
+  .pc .m { margin-top:auto; padding-top:6px; border-top:2px solid var(--acc); font-weight:700; color:var(--ink); font-size:8.3pt; }
+  .later { margin-top:6mm; font-size:9pt; color:#333; border-left:3px solid var(--acc); padding-left:9px; }
+  .gal6 { display:grid; grid-template-columns:repeat(3,1fr); gap:8px; }
+  .gal6 figure { margin:0; position:relative; border-radius:5px; overflow:hidden; }
+  .gal6 img { width:100%; aspect-ratio:16/10; object-fit:cover; display:block; }
+  .gal6 figcaption { position:absolute; left:0; right:0; bottom:0; padding:2.5mm 3mm; color:#fff; font-size:7.6pt; background:linear-gradient(transparent, rgba(0,0,0,.82)); }
+  .gal6 figcaption b { font-size:9pt; display:block; }
+  .gal6 .to { position:absolute; top:6px; right:6px; background:var(--acc); color:#fff; font-weight:800; font-size:7pt; padding:2px 6px; border-radius:99px; }
+  .idea2 { display:grid; grid-template-columns:0.9fr 1.1fr; gap:0; background:var(--ink); color:#ddd; border-radius:6px; overflow:hidden; margin-top:7mm; }
+  .idea2 img { width:100%; height:100%; object-fit:cover; display:block; }
+  .idea2 .t { padding:6mm; font-size:8.6pt; }
+  .idea2 .t b.s { display:block; color:#fff; font-size:13pt; line-height:1.2; margin:5px 0 6px; }
+  .idea2 ol { margin:0; padding-left:15px; } .idea2 li { padding:2px 0; border:0; font-size:8.5pt; } .idea2 li::before { content:none; }
+  .tl { display:flex; flex-wrap:wrap; gap:6px; margin-top:6mm; align-items:center; font-size:8.8pt; }
+  .tl span { background:#fff; border-radius:99px; padding:4px 11px; font-weight:600; }
+  .tl em { font-style:normal; color:var(--acc); font-weight:800; }
+  .pk3 { display:grid; grid-template-columns:repeat(3,1fr); gap:9px; }
+  .pk3 .p { padding:4.5mm; }
+  .pk3 .p h3 { font-size:12pt; } .pk3 li { font-size:8.4pt; padding:2px 0; }
+  .sub { font-size:10pt; color:#333; margin:-2px 0 4mm; } .sub b { color:var(--acc); }
+  .why3 { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .why3 div { font-size:8.5pt; color:#333; border-top:3px solid var(--acc); padding-top:5px; }
+  .why3 b { display:block; font-size:10.5pt; color:var(--ink); margin-bottom:2px; line-height:1.2; }
+  .w4 { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .w4 img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:4px; display:block; }
+  .w4 b { display:block; font-size:8.6pt; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+  .w4 small { color:var(--acc); font-size:7.5pt; font-weight:800; }
+  .qs2 { display:grid; grid-template-columns:1fr 1fr; gap:2px 14px; counter-reset:q; }
+  .qs2 div { font-size:8.4pt; padding:4px 0 4px 20px; border-top:1px solid var(--line); position:relative; }
+  .qs2 div::before { counter-increment:q; content:counter(q); position:absolute; left:0; top:3px; font-weight:800; color:var(--acc); }
+  .cta { background:var(--acc); color:#fff; border-radius:6px; padding:5mm 6mm; margin-top:5mm; font-size:9.5pt; display:flex; justify-content:space-between; gap:12px; align-items:center; }
+  .cta b { font-size:13pt; display:block; }
+  .src2 { font-size:6.8pt; color:var(--muted); margin-top:4mm; line-height:1.35; }
+  h2.sm { font-size:13pt; margin:6mm 0 3mm; }
+  @media screen { .hyp div, .pc, .why3 div, .qs2 div, .idea2 .t, .later, .intro { font-size:15px; } .pc h3 { font-size:21px; } .pc .wd div, .pc li { font-size:14px; } .pc .wd b { font-size:18px; } .hyp b { font-size:20px; } .why3 b { font-size:18px; } .idea2 .t b.s { font-size:22px; } .w4 b { font-size:15px; } .gal6 figcaption { font-size:13px; } .gal6 figcaption b { font-size:16px; } .cta { font-size:16px; } .cta b { font-size:22px; } .src2 { font-size:12px; } h2.sm { font-size:24px; } }
+  @media screen and (max-width:760px) { .hyp, .pri, .pk3, .why3, .qs2, .idea2 { grid-template-columns:1fr !important; } .gal6, .w4 { grid-template-columns:1fr 1fr !important; } .cta { flex-direction:column; align-items:flex-start; } }
+  @media print { .cover { height:158mm; } .idea2 img { min-height:95mm; } .cover h1 { font-size:42pt; } .hyp div { font-size:9.8pt; padding:6mm; } .hyp b { font-size:13pt; } .gal6 img { aspect-ratio:4/3; } .idea2 .t { font-size:9.2pt; } .idea2 li { font-size:9pt; padding:3px 0; } .pc li { font-size:8.8pt; } }
 </style>
 </head>
 <body>
@@ -184,159 +242,131 @@
   <div class="cover"><div class="brandbar"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><a class="site" href="https://jel.kz">jel.kz</a></div><div class="in">
     <span class="tag">JEL LABS × INVESTLINK · КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ</span>
     <h1>Результат<br>меряем пополненными<br><em>счетами</em></h1>
-    <p>JEL Labs — AI-лаборатория из Алматы. Мы прошли путь клиента Investlink от рекламы до первой сделки и собрали мировую практику брокеров: что сработало и в каких цифрах. Предлагаем видео и инструменты, которые помогают клиенту дойти до пополнения счёта. Эффект считаем на ваших данных.</p>
+    <p>JEL Labs — AI-лаборатория из Алматы. Делаем видео, сайты и Telegram-ботов. Мы прошли путь клиента Investlink от рекламы до первой сделки и собрали, что сработало у брокеров в мире. Ниже три предложения, у каждого своя метрика.</p>
   </div></div>
-
   <div class="pad">
-    <h2>Мировая практика <em>в цифрах</em></h2>
-    <div class="world">
-      <div><b>$53 → $20</b>Robinhood: столько стоил пополненный счёт до и после того, как награду за приглашение стали давать после привязки банка<i>Robinhood S-1, 2021</i></div>
-      <div><b>+104%</b>к средней сумме первого пополнения у онлайн-брокера, который отправлял новым клиентам персональный ролик<i>SundaySky, данные вендора</i></div>
-      <div><b>20,34%</b>новых клиентов Stash сделали первый депозит после автоматических цепочек писем и push<i>Braze, кейс Stash</i></div>
-      <div><b>+414%</b>регистраций в инвест-приложении Bibit за три месяца коротких роликов, при этом регистрация стала дешевле на 10,5%<i>TikTok for Business</i></div>
-      <div><b>−42%</b>стоимость привлечения у инвест-приложения Alinea на коротких видео<i>TikTok for Business</i></div>
-      <div><b>+37%</b>установок и +43% регистраций у N26 в Испании на коротких видео, по замеру с контрольной группой<i>TikTok for Business</i></div>
-      <div><b>129 тыс.</b>заявок на IPO КазМунайГаза, 99% из них онлайн. Событие само приводит людей открывать счета<i>Самрук-Казына, 2022</i></div>
-      <div><b>6 млн</b>пользователей у «Пульса», соцсети внутри Т-Инвестиций. Сообщество удерживает инвесторов в приложении<i>Коммерсантъ, 08.2025</i></div>
+    <h2>С чего <em>начнём разговор</em></h2>
+    <p class="intro">Две гипотезы, которые хотим проверить на ваших данных в первую очередь.</p>
+    <div class="hyp">
+      <div><b>Тариф Start с 0% сложно найти</b>Он есть в приложении, но на странице, где клиент сравнивает тарифы, его нет. Человек видит минимум $2 за сделку и может уйти раньше, чем узнает про бесплатный вариант.<i>Проверим: конверсия со страницы тарифов в установку</i></div>
+      <div><b>Пополнение — самый длинный шаг</b>Нужно выйти в приложение банка, купить доллары и отправить международный перевод на счёт в США. Это курсовая разница, комиссия банка и несколько дней ожидания. В Halyk Invest счёт пополняют картой в одном приложении.<i>Проверим: доля клиентов, пополнивших счёт после верификации</i></div>
     </div>
-
-    <h2 style="margin-top:7mm">Что мы <em>заметили</em> у Investlink</h2>
-    <div class="ins ins4">
-      <div class="i"><span class="n">01</span><b>Start не найти на странице тарифов</b>Тариф с 0% комиссии есть в приложении, но там, где клиент сравнивает тарифы, его нет.</div>
-      <div class="i"><span class="n">02</span><b>Цифры звучат по-разному</b>Ставка на остаток и лимит защиты на разных страницах указаны по-разному.</div>
-      <div class="i"><span class="n">03</span><b>Пополнять приходится долларовым переводом</b>Скорее всего, здесь клиенты уходят чаще всего. Это гипотеза, проверим её на ваших данных.</div>
-      <div class="i"><span class="n">04</span><b>Видео перестали выходить</b>Последний ролик на YouTube вышел в октябре 2025, хотя разговорные ролики смотрели хорошо.</div>
-</div>
+    <div class="tl" style="margin-top:8mm"><em>Как работаем:</em><span>Бриф 30 минут</span>→<span>Скелет на одной странице, вы утверждаете</span>→<span>Герои и стиль</span>→<span>Производство</span>→<span>Сдача во всех форматах</span></div>
   </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · WhatsApp <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <!-- 2 -->
 <section class="page">
   <div class="pad">
-    <h2>Три <em>приоритета</em></h2>
-    <div class="lead3">
-      <div class="l"><span class="n">01 · ВИТРИНА · 2 НЕДЕЛИ</span><b>Книга фактов и страница тарифов со Start</b>Защиту и ставку везде описываем одинаково. На лендинге тарифов сравниваем Start, Pro, Premium и Private, там же калькулятор сделки. Для согласования рекламы готовим чек-лист по правилам AFSA и архив, который AFSA требует хранить 6 лет.<em>Метрика: конверсия со страницы тарифов в установку и ни одного расхождения в цифрах</em></div>
-      <div class="l"><span class="n">02 · ПОПОЛНЕНИЕ · 4–6 НЕДЕЛЬ</span><b>Помогаем пополнить счёт</b>Видеогиды «Пополнить счёт за 10 минут» для каждого банка, на русском и казахском. Telegram-бот круглосуточно отвечает на вопросы о верификации и пополнении, а готового клиента передаёт консультанту. После верификации клиент получает персональное видео: три шага до первого пополнения.<em>Метрика: сколько клиентов пополнили счёт и на какую сумму, в сравнении с контрольной группой (A/B)</em></div>
-      <div class="l"><span class="n">03 · ПОВОДЫ ВОЙТИ · ПОСТОЯННО</span><b>Ролики к IPO и короткие видео каждый день</b>К каждому крупному IPO США делаем нейтральный ролик на 60 секунд, карточки и лендинг с листом ожидания. Каждый день выпускаем вертикальные ролики на данных Investlink AI и нарезки эфиров консультантов и основателя, с субтитрами на казахском и русском.<em>Метрика: заявки на IPO, пополнения в дни размещения, подписки и охват</em></div>
+    <h2>Три <em>предложения</em></h2>
+    <p class="intro">Каждое опирается на то, что уже сработало у других. Цифры поставщиков помечены.</p>
+    <div class="pri">
+      <div class="pc"><span class="lbl">01 · ПИЛОТ · 6 НЕДЕЛЬ</span><h3>Довести клиента до первого пополнения</h3>
+        <div class="wd"><div class="h">В МИРЕ</div>
+          <div><b>+104%</b>к средней сумме первого пополнения у онлайн-брокера с персональным роликом<s>SundaySky, данные поставщика</s></div>
+          <div><b>20,34%</b>клиентов Stash сделали первый депозит после цепочки писем и push<s>Braze, данные поставщика</s></div>
+        </div>
+        <ul><li>Справочник цифр: ставки, защита, тарифы — одинаково везде</li><li>Страница тарифов, где виден Start</li><li>Видеогиды по пополнению для банков ваших клиентов, на русском и казахском</li><li>Telegram-бот круглосуточно отвечает и передаёт клиента консультанту</li><li>Персональное видео после верификации: три шага до пополнения</li></ul>
+        <div class="m">Метрика: доля и сумма первых пополнений против контрольной группы</div></div>
+      <div class="pc"><span class="lbl">02 · КАЖДЫЙ ДЕНЬ</span><h3>Короткие видео на данных Investlink AI</h3>
+        <div class="wd"><div class="h">В МИРЕ</div>
+          <div><b>+414%</b>регистраций у инвест-приложения Bibit за три месяца, регистрация на 10,5% дешевле<s>TikTok for Business, данные платформы</s></div>
+          <div><b>−42%</b>стоимость привлечения у Alinea Invest<s>TikTok for Business, данные платформы</s></div>
+          <div><b>+37%</b>установок и +43% регистраций у N26 в Испании<s>TikTok for Business, замер с контрольной группой</s></div>
+        </div>
+        <ul><li>Вертикальные ролики о том, что показывает Investlink AI</li><li>Нарезки эфиров консультантов и основателя</li><li>AI-ведущий, который не меняется от ролика к ролику</li><li>Субтитры на казахском и русском</li></ul>
+        <div class="m">Метрика: стоимость регистрации и установки, подписки</div></div>
+      <div class="pc"><span class="lbl">03 · К КАЖДОМУ IPO</span><h3>Поводы открыть счёт</h3>
+        <div class="wd"><div class="h">В МИРЕ</div>
+          <div><b>129 тыс.</b>заявок на IPO КазМунайГаза, 99% из них онлайн<s>Самрук-Казына, 2022</s></div>
+          <div><b>$53 → $20</b>стоимость пополненного счёта у Robinhood, когда награду за приглашение стали давать после привязки банка<s>Robinhood S-1, 2021</s></div>
+          <div><b>6 млн</b>пользователей у «Пульса», сообщества внутри Т-Инвестиций<s>Коммерсантъ, 08.2025</s></div>
+        </div>
+        <ul><li>Ролик на 60 секунд и лендинг с листом ожидания к крупным IPO США</li><li>Сообщество в Telegram с регулярными разборами</li><li>Награда за приглашение друга — после одобрения ваших юристов</li></ul>
+        <div class="m">Метрика: заявки на IPO, пополнения в дни размещения</div></div>
     </div>
-
-    <h2 style="margin-top:7mm">Что можно сделать <em>дальше</em></h2>
-    <div class="more">
-      <div><b>«Награда за пополнение друга»</b>В отрасли эта механика проверена лучше других. Запускаем, когда её одобрят ваши юристы и появится техническая возможность начислять бонус.</div>
-      <div><b>Цепочки активации и удержания</b>Сообщения на типовые случаи: «пополнил, но не включил начисления», «7 дней без сделок». Правило США о дневных сделках объясняем раньше, чем клиент на нём ошибётся.</div>
-      <div><b>Креативы под гипотезы</b>30–50 вариантов в месяц на разные темы: специалист по США, Start 0%, доход на долларовый остаток, IPO, халяль. Финансовую рекламу в Meta настраиваем по её правилам.</div>
-      <div><b>Халяль-трек на казахском</b>Как проверяют акцию, как очищают доход, разбор Smart Halal. Халяль-раздел уже есть у Halyk и Tabys, поэтому выделиться можно подробностью объяснений.</div>
-      <div><b>«Настоящий Investlink»</b>Страница со списком официальных каналов, короткий ролик о том, как отличить подделку, и бот, который проверяет ссылку.</div>
-      <div><b>Казахская версия сайта</b>Ключевые страницы и лендинги на казахском языке.</div>
-    </div>
-    <p class="src">Источники: сайт, тарифы, App Store и Google Play, YouTube и Telegram Investlink; Forbes.kz; AFSA; Robinhood S-1 (SEC); SundaySky; Braze; TikTok for Business; Самрук-Казына; Коммерсантъ. Данные на 01.12.2026. Полный отчёт с источниками пришлём по запросу.</p>
+    <div class="later"><b>Позже можно добавить:</b> объяснения халяль-скрининга на казахском, цепочки писем и push для удержания, 30–50 рекламных креативов в месяц, страницу официальных каналов против подделок, казахскую версию сайта.</div>
+    <p class="src2">Источники: сайт и тарифы Investlink; Forbes.kz (06.10.2025); Halyk Invest; SundaySky; Braze, кейс Stash; TikTok for Business — кейсы Bibit, Alinea, N26; Самрук-Казына; Robinhood S-1 (SEC, 2021); Коммерсантъ. Кейсы поставщиков и платформ приводятся по их данным. Данные на 01.12.2026, полный отчёт с источниками пришлём по запросу.</p>
   </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
-
-<!-- 2b -->
-<section class="page">
-  <div class="pad">
-    <h2>Форматы <em>работы</em></h2>
-    <div class="flex-note"><b>Состав обсуждаем.</b> Ниже варианты, с которых можно начать. Любой пункт можно убрать или заменить, а можно собрать свой набор под ваши задачи и бюджет.</div>
-    <div class="pk">
-      <div class="p hl"><h3>Пилот</h3><div class="s">«Витрина и активация» · 6 недель</div>
-        <ul><li>Книга фактов и лендинг тарифов</li><li>3 видеогида по пополнению</li><li>Прототип Telegram-бота</li><li>A/B-тест персонального видео</li></ul>
-        <div class="price">Успех пилота меряем ростом доли клиентов, пополнивших счёт</div></div>
-      <div class="p"><h3>Кампания</h3><div class="s">После пилота</div>
-        <ul><li>Ролики к ближайшим IPO</li><li>30–50 креативов под гипотезы</li><li>Лендинги с A/B</li><li>Русский, казахский, английский</li></ul>
-        <div class="price">Стоимость назовём после брифа</div></div>
-      <div class="p"><h3>Постоянно</h3><div class="s">Абонемент</div>
-        <ul><li>Короткие ролики каждый день</li><li>Цепочки удержания</li><li>Халяль-трек и сообщество</li><li>Один контакт в студии, выпуск по графику</li></ul>
-        <div class="price">Стоимость назовём после брифа</div></div>
-    </div>
-
-    <h2 style="margin-top:8mm">Вопросы <em>к брифу</em></h2>
-    <div class="qs">
-      <div>Какие у вас конверсии по шагам: установка → верификация → пополнение → первая сделка? На каком шаге уходит больше всего людей?</div>
-      <div>Как клиент сегодня пополняет счёт, сколько это стоит и сколько времени занимает? Планируете пополнение картой?</div>
-      <div>Тариф Start действует? Его нет на странице тарифов намеренно?</div>
-      <div>Сколько вам стоит пополненный клиент и откуда приходят лучшие клиенты?</div>
-      <div>Как сейчас согласуется реклама и кто её подписывает?</div>
-      <div>Какой клиент для вас главный в 2027 году, если выбрать одного?</div>
-    </div>
-    <div class="note">Требования регулятора учитываем с первого дня. Работаем по правилам AFSA о финансовой рекламе (COB 3.3, обязательные элементы Schedule 5, архив по COB 3.5) и по статье 14 закона РК «О рекламе». Риски показываем так же заметно, как выгоды, доходность не обещаем, каждый материал проходит ваш комплаенс.</div>
-  </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · WhatsApp <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <!-- 3 -->
 <section class="page">
   <div class="pad">
     <h2>Как это может <em>выглядеть</em></h2>
-    <p style="color:var(--muted);margin-bottom:5mm">Эти концепт-кадры JEL Labs сделала для Investlink. Каждый относится к одному из направлений выше.</p>
-    <div class="gal">
-      <figure class="g-big"><img src="img/investlink2/02_shield_almaty.jpg" alt=""><figcaption><b>Щит над капиталом</b>Имиджевый кадр о защите активов и страховании счетов</figcaption></figure>
-      <figure class="g-tall"><img src="img/investlink2/08_investor_portrait.jpg" alt=""><figcaption><b>Лицо кампании</b>Портрет инвестора</figcaption></figure>
-      <figure class="g-w3"><img src="img/investlink2/03_ai_agent.jpg" alt=""><figcaption><b>AI-агент как герой</b>Запуск Investlink AI</figcaption></figure>
-      <figure class="g-w3"><img src="img/investlink2/05_chess_options.jpg" alt=""><figcaption><b>Опционы как стратегия</b>Серия «Просто о сложном»</figcaption></figure>
-      <figure class="g-tall"><img src="img/investlink2/07_story_phone.jpg" alt=""><figcaption><b>Сторис 9:16</b>Рекламная сторис</figcaption></figure>
-      <figure class="g-big"><img src="img/investlink2/06_billboard.jpg" alt=""><figcaption><b>Наружная реклама</b>AI-ведущая на билборде в Алматы</figcaption></figure>
-      <figure class="g-w3"><img src="img/investlink2/04_ipo_doors.jpg" alt=""><figcaption><b>IPO до начала торгов</b>Заявка раньше, чем откроются торги</figcaption></figure>
-      <figure class="g-w3"><img src="img/investlink2/01_wallstreet_steppe.jpg" alt=""><figcaption><b>Рынок США в телефоне</b>Торговля из любого места</figcaption></figure>
+    <p class="intro">Концепт-кадры JEL Labs для Investlink. Номер в углу — к какому предложению кадр относится.</p>
+    <div class="gal6">
+      <figure><img src="img/investlink2/02_shield_almaty.jpg" alt=""><span class="to">01</span><figcaption><b>Защита активов</b>Имиджевый кадр для страницы тарифов и бота</figcaption></figure>
+      <figure><img src="img/investlink2/08_investor_portrait.jpg" alt="" style="object-position:center 25%"><span class="to">02</span><figcaption><b>Лицо кампании</b>Портрет инвестора</figcaption></figure>
+      <figure><img src="img/investlink2/03_ai_agent.jpg" alt=""><span class="to">02</span><figcaption><b>Investlink AI как герой</b>Ежедневные ролики</figcaption></figure>
+      <figure><img src="img/investlink2/05_chess_options.jpg" alt=""><span class="to">02</span><figcaption><b>Опционы как стратегия</b>Объясняющий ролик</figcaption></figure>
+      <figure><img src="img/investlink2/06_billboard.jpg" alt=""><span class="to">02</span><figcaption><b>Наружная реклама</b>AI-ведущая на билборде в Алматы</figcaption></figure>
+      <figure><img src="img/investlink2/04_ipo_doors.jpg" alt=""><span class="to">03</span><figcaption><b>IPO до начала торгов</b>Заявка раньше, чем откроются торги</figcaption></figure>
+    </div>
+
+    <div class="idea2">
+      <img src="img/investlink2/01_wallstreet_steppe.jpg" alt="">
+      <div class="t"><span class="tag">ИДЕЯ РОЛИКА · 30 СЕКУНД · К ПРЕДЛОЖЕНИЮ 02</span>
+        <b class="s">«Investlink AI следит за рынком. Решаете вы.»</b>
+        <ol>
+          <li>Вечер, Алматы. Человек едет с работы в пробке.</li>
+          <li>Дома ужин с семьёй, на графики времени нет.</li>
+          <li>Над телефоном появляются сигналы, которые собирает Investlink AI: сделки конгрессменов США, мнения аналитиков, обсуждения инвесторов.</li>
+          <li>Investlink AI сводит их в одну карточку: что происходит и почему.</li>
+          <li>Человек читает минуту, думает и решает сам.</li>
+          <li>Финал: Investlink AI, лицензия AFSA, предупреждение о рисках.</li>
+        </ol>
+        <p style="font-size:7.6pt;opacity:.7;margin-top:6px">Сценарий и тексты утверждаем с вами и вашим комплаенсом до производства.</p>
+      </div>
     </div>
   </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · WhatsApp <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
+<!-- 4 -->
 <section class="page">
   <div class="pad">
-    <h2>Идея для старта: <em>запуск Investlink AI</em></h2>
-    <div class="idea"><img src="img/investlink/f1.jpg" alt=""><div class="t">
-      <span class="tag">РОЛИК 30 СЕКУНД · ИДЕЯ</span>
-      <p style="margin-top:8px"><b>«Рынок не спит. Вам — можно.»</b></p>
-      <ol>
-        <li>Вечер, Алматы. Человек едет с работы в пробке. VO: «Рынок работает, пока работаете вы».</li>
-        <li>Дома ужин с семьёй — на графики времени нет.</li>
-        <li>Над телефоном оживают сигналы: сделки Конгресса США, обсуждения в соцсетях, выбор аналитиков, бычьи техсигналы.</li>
-        <li>Investlink AI собирает всё это в одну карточку: что происходит и почему.</li>
-        <li>Человек читает минуту, думает и решает сам. VO: «Решение за вами».</li>
-        <li>Финал: Investlink AI, лицензия AFSA, дисклеймер о рисках.</li>
-      </ol>
-      <p style="margin-top:6px"><i>Закадр: «Investlink AI следит за рынком. Решаете вы».</i></p>
-      <p style="font-size:8pt;opacity:.7;margin-top:6px">Структуру и тексты утверждаем с вами и вашим комплаенсом до производства.</p>
-    </div></div>
-
-    <h2 style="margin-top:7mm">Как мы <em>работаем</em></h2>
-    <div class="steps">
-      <div class="step"><div class="n">01</div><b>Бриф</b>30 минут. Говорим о целях, аудитории, KPI и о том, что вы уже пробовали.</div>
-      <div class="step"><div class="n">02</div><b>Скелет</b>Идея, структура и ключевые фразы на одной странице. Вы утверждаете её до производства.</div>
-      <div class="step"><div class="n">03</div><b>Образ</b>Выбираем героев, места и стиль, и дальше они не меняются от ролика к ролику.</div>
-      <div class="step"><div class="n">04</div><b>Производство</b>Кадры, анимация, голос, музыка, монтаж, цвет.</div>
-      <div class="step"><div class="n">05</div><b>Сдача</b>Отдаём все нужные форматы и языковые версии в максимальном качестве.</div>
-    </div>
-    
-
-    </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
-
-<section class="page">
-  <div class="pad">
-    <h2>Почему <em>JEL Labs</em></h2>
-    <div class="why">
-      <div><b>11 минут</b>анимационного AI-фильма «Сделано для тебя». В нём нет ни одного слова, а герои выглядят одинаково во всех кадрах.</div>
-      <div><b>3 языка</b>сайт и семь фильмов для GET2GEAR на русском, казахском и английском. Клиент принял все материалы.</div>
-      <div><b>Kazakhmys</b>3D-фильм о солнечной станции и 3D-презентация вахтового посёлка.</div>
-      <div><b>RESTORED</b>новый sci-fi фильм для международного конкурса Higgsfield, ноябрь 2026.</div>
-    </div>
-    <h2>Наши <em>работы</em></h2>
-    <div class="works">
-      <a class="w" href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/showreel.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
-      <a class="w" href="https://www.youtube.com/watch?v=9Edt1omeVcA"><img src="img/descase-c.jpg" alt=""><b>Des-Case: AI-реклама</b><small>Смотреть →</small></a>
-      <a class="w" href="https://www.youtube.com/watch?v=jt35L7mphVM"><img src="img/r_S05_K01_drop-pod.jpg" alt=""><b>RESTORED, sci-fi фильм</b><small>Смотреть →</small></a>
-      <a class="w" href="https://www.youtube.com/watch?v=p4XkdKu3bMo"><img src="img/made-for-you.jpg" alt=""><b>«Сделано для тебя»</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>GET2GEAR: сайт + 7 фильмов</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><b>Kazakhmys: солнечная станция</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>ENTRINE: AI-персонажи</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/family-archive-film"><img src="img/family-archive-film.jpg" alt=""><b>Семейный фильм</b><small>Смотреть →</small></a>
-      
+    <h2>Форматы <em>работы</em></h2>
+    <p class="sub"><b>Состав и бюджет обсуждаем.</b> Любой пункт можно убрать или заменить.</p>
+    <div class="pk3">
+      <div class="p hl"><h3>Пилот</h3><div class="s">6 недель · предложение 01</div>
+        <ul><li>Справочник цифр и страница тарифов</li><li>Видеогиды по пополнению</li><li>Прототип Telegram-бота</li><li>A/B-тест персонального видео</li></ul>
+        <div class="price">Стоимость назовём после брифа</div></div>
+      <div class="p"><h3>Кампания</h3><div class="s">После пилота · предложения 02–03</div>
+        <ul><li>Ролики и лендинги к ближайшим IPO</li><li>Рекламные креативы под разные темы</li><li>Русский и казахский</li></ul>
+        <div class="price">Стоимость назовём после брифа</div></div>
+      <div class="p"><h3>Абонемент</h3><div class="s">Каждый месяц</div>
+        <ul><li>Короткие ролики каждый день</li><li>Сообщество и цепочки удержания</li><li>Один контакт в студии, выпуск по графику</li></ul>
+        <div class="price">Стоимость назовём после брифа</div></div>
     </div>
 
-    <div class="next"><b>Следующий шаг</b>Начнём с брифа на 30 минут. После него пришлём скелет первой кампании, концепт-кадры в вашем стиле и смету.<br><span style="opacity:.9">jel.labskz@gmail.com · +7 701 705 87 18 · jel.kz</span></div>
+    <h2 class="sm">Почему <em>JEL Labs</em></h2>
+    <div class="why3">
+      <div><b>Реклама проходит регулятора</b>Работаем по правилам AFSA о финансовой рекламе и статье 14 закона РК «О рекламе». Риски показываем так же заметно, как выгоды, доходность не обещаем, каждый материал проходит ваш комплаенс.</div>
+      <div><b>Видео, сайт и бот в одной команде</b>Для GET2GEAR сделали сайт и семь фильмов на русском, казахском и английском. Клиент принял все материалы.</div>
+      <div><b>Одни и те же герои в каждом ролике</b>Так сделан наш 11-минутный анимационный фильм «Сделано для тебя». То же нужно для AI-ведущего и ежедневных роликов.</div>
+    </div>
+
+    <h2 class="sm">Работы</h2>
+    <div class="w4">
+      <a href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/r_S05_K01_drop-pod.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
+      <a href="https://jel.kz/ru/cases/des-case"><img src="img/descase-c.jpg" alt=""><b>Des-Case: рекламный фильм</b><small>Смотреть →</small></a>
+      <a href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>GET2GEAR: сайт и 7 фильмов</b><small>Смотреть →</small></a>
+      <a href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>ENTRINE: AI-персонажи</b><small>Смотреть →</small></a>
+    </div>
+
+    <h2 class="sm">Вопросы <em>к брифу</em></h2>
+    <div class="qs2">
+      <div>Какие у вас конверсии по шагам: установка → верификация → пополнение → первая сделка?</div>
+      <div>Как клиенты сегодня пополняют счёт, через какие банки и сколько это занимает?</div>
+      <div>Тариф Start действует? Его нет на странице тарифов намеренно?</div>
+      <div>Сколько вам стоит пополненный клиент и откуда приходят лучшие клиенты?</div>
+      <div>Как сейчас согласуется реклама и кто её подписывает?</div>
+      <div>Какой клиент для вас главный в 2027 году?</div>
+    </div>
+
+    <div class="cta"><div><b>Начнём с брифа на 30 минут</b>После него пришлём скелет пилота, концепт-кадры в вашем стиле и смету.</div><div style="white-space:nowrap;font-weight:700">jel.labskz@gmail.com<br>WhatsApp +7 701 705 87 18</div></div>
   </div>
-<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · WhatsApp <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 </body>
 </html>
