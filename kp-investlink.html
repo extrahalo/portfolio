@@ -179,7 +179,7 @@
   /* v-audit */
   .cover { background-position: 70% center; }
   .cover .in p { max-width:112mm; }
-  .hyp { display:grid; grid-template-columns:1fr 1fr; gap:12px 18px; }
+  .hyp { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px 18px; }
   .hyp div { background:#fff; border-radius:6px; padding:5mm; font-size:9.2pt; color:#333; }
   .hyp b { display:block; font-size:12pt; color:var(--ink); margin-bottom:4px; line-height:1.2; }
   .hyp i { display:block; font-style:normal; color:var(--acc); font-weight:600; margin-top:5px; font-size:8.4pt; }
@@ -219,7 +219,7 @@
   .why3 { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
   .why3 div { font-size:8.5pt; color:#333; border-top:3px solid var(--acc); padding-top:5px; }
   .why3 b { display:block; font-size:10.5pt; color:var(--ink); margin-bottom:2px; line-height:1.2; }
-  .w4 { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; }
+  .w4 > * { display:block; min-width:0; } .w4 { display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); gap:8px; }
   .w4 img { width:100%; aspect-ratio:16/10; object-fit:cover; border-radius:4px; display:block; }
   .w4 b { display:block; font-size:8.6pt; margin-top:3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
   .w4 small { color:var(--acc); font-size:7.5pt; font-weight:800; }
@@ -232,7 +232,7 @@
   h2.sm { font-size:13pt; margin:6mm 0 3mm; }
   @media screen { .hyp div, .pc, .why3 div, .qs2 div, .idea2 .t, .later, .intro { font-size:15px; } .pc h3 { font-size:21px; } .pc .wd div, .pc li { font-size:14px; } .pc .wd b { font-size:18px; } .hyp b { font-size:20px; } .why3 b { font-size:18px; } .idea2 .t b.s { font-size:22px; } .w4 b { font-size:15px; } .gal6 figcaption { font-size:13px; } .gal6 figcaption b { font-size:16px; } .cta { font-size:16px; } .cta b { font-size:22px; } .src2 { font-size:12px; } h2.sm { font-size:24px; } }
   @media screen and (max-width:760px) { .hyp, .pri, .pk3, .why3, .qs2, .idea2 { grid-template-columns:1fr !important; } .gal6, .w4 { grid-template-columns:1fr 1fr !important; } .cta { flex-direction:column; align-items:flex-start; } }
-  @media print { .cover { height:158mm; } .idea2 img { min-height:95mm; } .cover h1 { font-size:42pt; } .hyp div { font-size:9.8pt; padding:6mm; } .hyp b { font-size:13pt; } .gal6 img { aspect-ratio:4/3; } .idea2 .t { font-size:9.2pt; } .idea2 li { font-size:9pt; padding:3px 0; } .pc li { font-size:8.8pt; } }
+  @media print { .cover { height:150mm; } .idea2 img { min-height:95mm; } .cover h1 { font-size:42pt; } .hyp div { font-size:9.8pt; padding:6mm; } .hyp b { font-size:13pt; } .gal6 img { aspect-ratio:4/3; } .idea2 .t { font-size:9.2pt; } .idea2 li { font-size:9pt; padding:3px 0; } .pc li { font-size:8.8pt; } }
 </style>
 </head>
 <body>
@@ -245,11 +245,12 @@
     <p>JEL Labs — AI-лаборатория из Алматы. Делаем видео, сайты и Telegram-ботов. Мы прошли путь клиента Investlink от рекламы до первой сделки и собрали, что сработало у брокеров в мире. Ниже три предложения, у каждого своя метрика.</p>
   </div></div>
   <div class="pad">
-    <h2>С чего <em>начнём разговор</em></h2>
-    <p class="intro">Две гипотезы, которые хотим проверить на ваших данных в первую очередь.</p>
-    <div class="hyp">
-      <div><b>Тариф Start с 0% сложно найти</b>Он есть в приложении, но на странице, где клиент сравнивает тарифы, его нет. Человек видит минимум $2 за сделку и может уйти раньше, чем узнает про бесплатный вариант.<i>Проверим: конверсия со страницы тарифов в установку</i></div>
-      <div><b>Пополнение — самый длинный шаг</b>Нужно выйти в приложение банка, купить доллары и отправить международный перевод на счёт в США. Это курсовая разница, комиссия банка и несколько дней ожидания. В Halyk Invest счёт пополняют картой в одном приложении.<i>Проверим: доля клиентов, пополнивших счёт после верификации</i></div>
+    <h2>Где мы видим <em>рост</em></h2>
+    <p class="intro">У Investlink уже есть то, на чём строится сильная реклама. Сейчас это почти не показано в видео.</p>
+    <div class="hyp hyp3">
+      <div><b>IPO США до начала торгов</b>У банковских брокеров этого нет. Каждое крупное размещение — готовый повод открыть счёт, а IPO КазМунайГаза показало, что казахстанцы приходят на такие события онлайн.<i>Предложение 03</i></div>
+      <div><b>Investlink AI каждый день даёт новый сюжет</b>Сделки конгрессменов, мнения аналитиков, обсуждения инвесторов. Это материал для коротких роликов, который не нужно придумывать с нуля.<i>Предложение 02</i></div>
+      <div><b>Консультантов хвалят по имени</b>Их знания и голос можно перенести в видео и Telegram-бота. Тогда клиент получает ответ и вечером, и дальше доходит до первого пополнения.<i>Предложение 01</i></div>
     </div>
     <div class="tl" style="margin-top:8mm"><em>Как работаем:</em><span>Бриф 30 минут</span>→<span>Скелет на одной странице, вы утверждаете</span>→<span>Герои и стиль</span>→<span>Производство</span>→<span>Сдача во всех форматах</span></div>
   </div>
@@ -343,15 +344,16 @@
     <div class="why3">
       <div><b>Реклама проходит регулятора</b>Работаем по правилам AFSA о финансовой рекламе и статье 14 закона РК «О рекламе». Риски показываем так же заметно, как выгоды, доходность не обещаем, каждый материал проходит ваш комплаенс.</div>
       <div><b>Видео, сайт и бот в одной команде</b>Для GET2GEAR сделали сайт и семь фильмов на русском, казахском и английском. Клиент принял все материалы.</div>
-      <div><b>Одни и те же герои в каждом ролике</b>Так сделан наш 11-минутный анимационный фильм «Сделано для тебя». То же нужно для AI-ведущего и ежедневных роликов.</div>
+      <div><b>AI-ведущие и герои, которые не меняются</b>Вертикальная реклама с AI-ведущей для ForYouBrokers (ОАЭ) и 11-минутный фильм «Сделано для тебя», где герои одинаковы во всех кадрах. То же нужно для ежедневных роликов Investlink.</div>
     </div>
 
     <h2 class="sm">Работы</h2>
     <div class="w4">
       <a href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/r_S05_K01_drop-pod.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
-      <a href="https://jel.kz/ru/cases/des-case"><img src="img/descase-c.jpg" alt=""><b>Des-Case: рекламный фильм</b><small>Смотреть →</small></a>
-      <a href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>GET2GEAR: сайт и 7 фильмов</b><small>Смотреть →</small></a>
-      <a href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>ENTRINE: AI-персонажи</b><small>Смотреть →</small></a>
+      <a href="https://jel.kz/ru/cases/des-case"><img src="img/descase-c.jpg" alt=""><b>Des-Case</b><small>Рекламный фильм →</small></a>
+      <a href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>GET2GEAR</b><small>Сайт и 7 фильмов →</small></a>
+      <a href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>ENTRINE</b><small>AI-персонажи →</small></a>
+      <div><img src="img/foryoubrokers.jpg" alt="" style="object-position:center 20%"><b>ForYouBrokers, ОАЭ</b><small style="color:var(--muted)">Демо, покажем на встрече</small></div>
     </div>
 
     <h2 class="sm">Вопросы <em>к брифу</em></h2>
