@@ -102,6 +102,15 @@
     .foot { position:static; max-width:1116px; margin:40px auto 0; padding:20px 0 40px; flex-wrap:wrap; gap:10px; font-size:14px; }
   }
   @media screen and (max-width:760px) { .brandbar { padding:16px; } .foot { margin:24px 16px 0; } }
+  .feat { display:grid; grid-template-columns:1fr 1fr; gap:9px; margin-bottom:6mm; }
+  .fc { position:relative; display:block; border-radius:6px; overflow:hidden; background:#000; color:#fff; }
+  .fc img { width:100%; height:50mm; object-fit:cover; display:block; opacity:.92; }
+  .fc div { position:absolute; left:0; right:0; bottom:0; padding:4mm; background:linear-gradient(transparent, rgba(0,0,0,.85)); }
+  .fc .t { color:var(--acc); font-weight:800; font-size:7.5pt; letter-spacing:.1em; text-transform:uppercase; }
+  .fc b { display:block; font-size:13pt; line-height:1.15; margin:2px 0; }
+  .fc small { font-size:8pt; opacity:.85; }
+  @media screen { .fc img { height:26vw; max-height:360px; } .fc b { font-size:22px; } .fc small, .fc .t { font-size:13px; } }
+  @media screen and (max-width:760px) { .feat { grid-template-columns:1fr !important; } .fc img { height:52vw; } }
 </style>
 </head>
 <body>
@@ -161,16 +170,16 @@
   <div class="p2">
     <div class="head2"><h2>Работы</h2><span class="kicker" style="color:var(--muted)">Нажмите на проект, чтобы посмотреть</span></div>
 
-    <a class="reel" href="https://www.youtube.com/watch?v=JndkVmIgBPU">
-      <img src="img/showreel.jpg" alt="">
-      <div><span class="t" style="color:var(--acc);font-weight:800;font-size:7.5pt;letter-spacing:.1em">ШОУРИЛ 2026</span><b>Лучшие кадры наших AI-фильмов за год</b><span style="opacity:.8">Смотреть на YouTube →</span></div>
-    </a>
+    <div class="feat">
+      <a class="fc" href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/showreel.jpg" alt=""><div><span class="t">Шоурил 2026</span><b>Лучшие кадры наших AI-фильмов</b><small>Смотреть на YouTube →</small></div></a>
+      <a class="fc" href="https://www.youtube.com/watch?v=9Edt1omeVcA"><img src="img/descase-c.jpg" alt=""><div><span class="t">AI-реклама</span><b>Des-Case — рекламный ролик</b><small>Смотреть на YouTube →</small></div></a>
+    </div>
 
     <div class="grid">
       <a class="card" href="https://www.youtube.com/watch?v=jt35L7mphVM"><img src="img/r_S06_B4_ring.jpg" alt=""><span class="t">Sci-fi фильм</span><b>RESTORED</b><small>Короткий метр для международного конкурса AI-фильмов, ноябрь 2026.</small></a>
       <a class="card" href="https://www.youtube.com/watch?v=p4XkdKu3bMo"><img src="img/made-for-you.jpg" alt=""><span class="t">Анимационный фильм</span><b>«Сделано для тебя»</b><small>11 минут без единого слова: отец и дочь, 15 лет одной семьи.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/family-archive-film"><img src="img/family-archive-film.jpg" alt=""><span class="t">Фильм-подарок</span><b>Семейный архив в движении</b><small>Оживлённые фото и голоса близких — к свадьбе.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/aitzhan"><img src="img/aitzhan.jpg" alt=""><span class="t">Документальное кино</span><b>«Айтжан. Мұра»</b><small>Персонажи, сцены и режиссёрский шотлист.</small></a>
+      <a class="card" href="https://www.youtube.com/watch?v=txXNPebxrm4"><img src="img/aitzhan-teaser-c.jpg" alt=""><span class="t">Семейно-документальный фильм</span><b>«Айтжан. Мұра» — тизер</b><small>Тизер фильма «Пока мы помним».</small></a>
       <a class="card" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><span class="t">Сайт + 7 фильмов</span><b>GET2GEAR</b><small>Сайт на трёх языках и серия промышленных фильмов.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><span class="t">3D и моушн</span><b>Солнечная станция Кенгир</b><small>Фильм для Kazakhmys.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/kazakhmys-shift-camp"><img src="img/kazakhmys-shift-camp.jpg" alt=""><span class="t">3D-презентация</span><b>Вахтовый посёлок Kazakhmys</b><small>Генплан, общежитие, столовая, доступ по RFID-карте.</small></a>
