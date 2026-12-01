@@ -125,6 +125,16 @@
   .idea li::before { content:none; }
   @media screen { .why div, .idea ol { font-size:14px; } .why b { font-size:24px; } .idea img { min-height:340px; } }
   @media screen and (max-width:760px) { .why, .idea { grid-template-columns:1fr 1fr !important; } .idea { grid-template-columns:1fr !important; } .idea .t { padding:16px; } }
+
+  .gal { display:grid; grid-template-columns:repeat(6,1fr); grid-auto-rows:34mm; gap:8px; }
+  .gal figure { margin:0; position:relative; border-radius:5px; overflow:hidden; background:#222; }
+  .gal img { width:100%; height:100%; object-fit:cover; display:block; }
+  .gal figcaption { position:absolute; left:0; right:0; bottom:0; padding:3mm; color:#fff; font-size:7.8pt; line-height:1.25; background:linear-gradient(transparent, rgba(0,0,0,.8)); }
+  .gal figcaption b { display:block; font-size:9pt; color:#fff; }
+  .g-big { grid-column:span 4; grid-row:span 2; } .g-tall { grid-column:span 2; grid-row:span 2; }
+  .g-w3 { grid-column:span 3; grid-row:span 1; } .g-w2 { grid-column:span 2; grid-row:span 1; }
+  @media screen { .gal { grid-auto-rows:16vw; } .gal figcaption { font-size:13px; } .gal figcaption b { font-size:16px; } }
+  @media screen and (max-width:760px) { .gal { grid-template-columns:1fr 1fr !important; grid-auto-rows:44vw; } .g-big { grid-column:span 2; } .g-tall { grid-column:span 1; grid-row:span 2; } .g-w3, .g-w2 { grid-column:span 2; } }
 </style>
 </head>
 <body>
@@ -189,6 +199,23 @@
 <div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <!-- 3 -->
+<section class="page">
+  <div class="pad">
+    <h2>Как это может <em>выглядеть</em></h2>
+    <p style="color:var(--muted);margin-bottom:5mm">Концепт-кадры, сгенерированные JEL Labs специально для Investlink. Каждый — заготовка под одно из направлений.</p>
+    <div class="gal">
+      <figure class="g-big"><img src="img/investlink2/02_shield_almaty.jpg" alt=""><figcaption><b>Щит над капиталом</b>Имидж: защита активов и страхование счетов — одним образом</figcaption></figure>
+      <figure class="g-tall"><img src="img/investlink2/08_investor_portrait.jpg" alt=""><figcaption><b>Лицо кампании</b>Портрет инвестора</figcaption></figure>
+      <figure class="g-w3"><img src="img/investlink2/03_ai_agent.jpg" alt=""><figcaption><b>AI-агент как герой</b>Запуск Investlink AI</figcaption></figure>
+      <figure class="g-w3"><img src="img/investlink2/05_chess_options.jpg" alt=""><figcaption><b>Опционы — это стратегия</b>Серия «Просто о сложном»</figcaption></figure>
+      <figure class="g-tall"><img src="img/investlink2/07_story_phone.jpg" alt=""><figcaption><b>Сторис 9:16</b>Перформанс-креатив</figcaption></figure>
+      <figure class="g-big"><img src="img/investlink2/06_billboard.jpg" alt=""><figcaption><b>Наружная реклама</b>AI-ведущая на билборде в Алматы</figcaption></figure>
+      <figure class="g-w3"><img src="img/investlink2/04_ipo_doors.jpg" alt=""><figcaption><b>IPO — раньше остальных</b>Доступ до начала торгов</figcaption></figure>
+      <figure class="g-w3"><img src="img/investlink2/01_wallstreet_steppe.jpg" alt=""><figcaption><b>Рынок США — из любой точки</b>Мир рынков в телефоне</figcaption></figure>
+    </div>
+  </div>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+
 <section class="page">
   <div class="pad">
     <h2>Идея для старта: <em>запуск Investlink AI</em></h2>
