@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<title>Предложение для Investlink</title>
+<title>JEL Labs × Investlink</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -66,16 +66,75 @@
   .note { font-size:8.2pt; color:var(--muted); border-left:3px solid var(--acc); padding-left:8px; margin-top:6mm; }
   .next { background:var(--acc); color:#fff; border-radius:6px; padding:6mm 7mm; margin-top:6mm; }
   .next b { font-size:13pt; display:block; margin-bottom:3px; }
+
+  @media screen {
+    html, body { background:var(--paper); }
+    .page { width:100%; height:auto; overflow:visible; }
+    .page + .page { margin-top:0; }
+    .body, .p2, .pad { max-width:1180px; margin:0 auto; padding:56px 32px 24px; }
+    h1 { font-size:clamp(40px, 6.5vw, 88px); }
+    h2 { font-size:clamp(22px, 2.4vw, 32px); }
+    body { font-size:16px; }
+    .step, .fact, .o, .card small, .w b { font-size:14px; }
+    .step b, .card b { font-size:16px; }
+  }
+  @media screen and (max-width: 760px) {
+    .body, .p2, .pad { padding:36px 16px 16px; }
+    .steps, .facts { grid-template-columns:1fr 1fr !important; }
+    .cols, .saw, .offer, .pk, .reel, .hero .side { grid-template-columns:1fr !important; }
+    .grid, .works { grid-template-columns:1fr 1fr !important; }
+    .strip { grid-template-columns:1fr 1fr !important; }
+    .frames { grid-template-columns:1fr !important; }
+    .frames img { height:auto !important; aspect-ratio:16/9; }
+    .head2 { flex-direction:column; align-items:flex-start; gap:6px; }
+  }
+
+  @media screen {
+    .cover { height:88vh; min-height:520px; }
+    .cover .in { left:max(32px, calc((100% - 1180px)/2 + 32px)); right:32px; bottom:56px; }
+    .cover p { max-width:640px; font-size:18px; }
+    .frames img { height:22vw; max-height:300px; }
+    .quote, .next { font-size:18px; }
+    li { font-size:15px; }
+  }
+  @media screen and (max-width: 760px) {
+    .cover .in { left:16px; right:16px; bottom:28px; }
+  }
+
+  .brandbar { position:absolute; z-index:2; top:0; left:0; right:0; display:flex; justify-content:space-between; align-items:center; padding:9mm 14mm; color:#fff; }
+  .logo { display:flex; align-items:center; gap:9px; font-weight:800; font-size:14pt; letter-spacing:-.3px; }
+  .logo img { height:28px; width:auto; display:block; }
+  .brandbar .site { font-size:9pt; font-weight:600; opacity:.85; }
+  .foot { position:absolute; left:14mm; right:14mm; bottom:8mm; display:flex; justify-content:space-between; align-items:center; font-size:8pt; color:var(--muted); border-top:1px solid #ddd8cd; padding-top:3mm; }
+  .foot .logo { font-size:10pt; color:var(--ink); gap:6px; }
+  .foot .logo img { height:18px; }
+  @media screen {
+    .brandbar { padding:24px max(32px, calc((100% - 1180px)/2 + 32px)); }
+    .foot { position:static; max-width:1116px; margin:40px auto 0; padding:20px 0 40px; flex-wrap:wrap; gap:10px; font-size:14px; }
+  }
+  @media screen and (max-width:760px) { .brandbar { padding:16px; } .foot { margin:24px 16px 0; } }
+
+  .why { display:grid; grid-template-columns:repeat(4,1fr); gap:10px; margin-bottom:6mm; }
+  .why div { background:#fff; border-radius:6px; padding:4mm; font-size:8.3pt; color:#333; }
+  .why b { display:block; font-size:15pt; color:var(--ink); line-height:1.05; margin-bottom:3px; }
+  .idea { display:grid; grid-template-columns:1fr 1.15fr; gap:12px; background:var(--ink); color:#fff; border-radius:6px; overflow:hidden; margin-top:6mm; }
+  .idea img { width:100%; height:100%; object-fit:cover; display:block; min-height:58mm; }
+  .idea .t { padding:6mm 6mm 6mm 0; }
+  .idea ol { margin:4px 0 0; padding-left:16px; font-size:8.6pt; }
+  .idea li { border:0; padding:2px 0; }
+  .idea li::before { content:none; }
+  @media screen { .why div, .idea ol { font-size:14px; } .why b { font-size:24px; } .idea img { min-height:340px; } }
+  @media screen and (max-width:760px) { .why, .idea { grid-template-columns:1fr 1fr !important; } .idea { grid-template-columns:1fr !important; } .idea .t { padding:16px; } }
 </style>
 </head>
 <body>
 
 <!-- 1 -->
 <section class="page">
-  <div class="cover"><div class="in">
-    <span class="tag">КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ</span>
+  <div class="cover"><div class="brandbar"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><a class="site" href="https://jel.kz">jel.kz</a></div><div class="in">
+    <span class="tag">JEL LABS × INVESTLINK · КОММЕРЧЕСКОЕ ПРЕДЛОЖЕНИЕ</span>
     <h1>Investlink:<br>сложный продукт —<br><em>простым видео</em></h1>
-    <p>Видео и AI-контент, которые объясняют акции США, IPO и AI-стратегии так, чтобы человек в Казахстане и Центральной Азии понял, поверил и открыл счёт.</p>
+    <p>JEL Labs — креативная AI-лаборатория из Алматы. Предлагаем видео и AI-контент, которые объясняют акции США, IPO и AI-стратегии так, чтобы человек в Казахстане и Центральной Азии понял, поверил и открыл счёт.</p>
   </div></div>
 
   <div class="pad">
@@ -92,7 +151,7 @@
     </div>
     <div class="quote">Наша задача — чтобы человек за <em>30 секунд</em> понял продукт и за <em>3 касания</em> дошёл до открытия счёта.</div>
   </div>
-</section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <!-- 2 -->
 <section class="page">
@@ -127,12 +186,26 @@
         <div class="price">Стоимость — после брифа</div></div>
     </div>
   </div>
-</section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <!-- 3 -->
 <section class="page">
   <div class="pad">
-    <h2>Как мы <em>работаем</em></h2>
+    <h2>Идея для старта: <em>запуск Investlink AI</em></h2>
+    <div class="idea"><img src="img/investlink/f1.jpg" alt=""><div class="t">
+      <span class="tag">РОЛИК 30 СЕКУНД · ЧЕРНОВИК ИДЕИ</span>
+      <p style="margin-top:8px"><b>«Пока вы живёте — AI следит за рынком»</b></p>
+      <ol>
+        <li>Вечер в Алматы. Человек возвращается с работы, у него нет времени на графики.</li>
+        <li>Над его телефоном оживают сигналы: сделки Конгресса, хайп на Reddit, выбор аналитиков.</li>
+        <li>AI собирает их в одну понятную подсказку.</li>
+        <li>Человек спокойно принимает решение сам.</li>
+        <li>Финал: Investlink AI, лицензия AFSA, дисклеймер о рисках.</li>
+      </ol>
+      <p style="font-size:8pt;opacity:.7;margin-top:6px">Структуру и тексты утверждаем с вами и вашим комплаенсом до производства.</p>
+    </div></div>
+
+    <h2 style="margin-top:7mm">Как мы <em>работаем</em></h2>
     <div class="steps">
       <div class="step"><div class="n">01</div><b>Бриф</b>30 минут: цели, аудитория, KPI, что уже было.</div>
       <div class="step"><div class="n">02</div><b>Скелет</b>Одна страница: идея, структура, ключевые фразы. Утверждаете до производства.</div>
@@ -142,21 +215,33 @@
     </div>
     <div class="note">Финансовая реклама — зона ответственности. Каждый текст согласуем с вашим комплаенсом до производства, в каждом ролике есть дисклеймер о рисках, мы не обещаем доходность и не используем лица реальных людей без разрешения.</div>
 
-    <h2 style="margin-top:8mm">Наши <em>работы</em></h2>
+    </div>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
+
+<section class="page">
+  <div class="pad">
+    <h2>Почему <em>JEL Labs</em></h2>
+    <div class="why">
+      <div><b>11 минут</b>анимационного AI-фильма «Сделано для тебя» — без единого слова, с героями, которые не меняются от кадра к кадру.</div>
+      <div><b>3 языка</b>сайт и семь фильмов для GET2GEAR на русском, казахском и английском. Клиент принял всё.</div>
+      <div><b>Kazakhmys</b>3D-фильм о солнечной станции и 3D-презентация вахтового посёлка.</div>
+      <div><b>RESTORED</b>новый sci-fi фильм для международного конкурса Higgsfield, ноябрь 2026.</div>
+    </div>
+    <h2>Наши <em>работы</em></h2>
     <div class="works">
-      <a class="w" href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/showreel-crop.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
+      <a class="w" href="https://www.youtube.com/watch?v=JndkVmIgBPU"><img src="img/showreel.jpg" alt=""><b>Шоурил 2026</b><small>Смотреть →</small></a>
       <a class="w" href="https://www.youtube.com/watch?v=jt35L7mphVM"><img src="img/r_S05_K01_drop-pod.jpg" alt=""><b>RESTORED, sci-fi фильм</b><small>Смотреть →</small></a>
       <a class="w" href="https://www.youtube.com/watch?v=p4XkdKu3bMo"><img src="img/made-for-you.jpg" alt=""><b>«Сделано для тебя»</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>Сайт + 7 корпоративных фильмов</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><b>3D-фильм для промышленной компании</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>AI-персонажи для рекламы</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><b>GET2GEAR: сайт + 7 фильмов</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><b>Kazakhmys: солнечная станция</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><b>ENTRINE: AI-персонажи</b><small>Смотреть →</small></a>
       <a class="w" href="https://jel.kz/ru/cases/family-archive-film"><img src="img/family-archive-film.jpg" alt=""><b>Семейный фильм</b><small>Смотреть →</small></a>
-      <a class="w" href="https://jel.kz/ru/cases/alaber"><img src="img/alaber.jpg" alt=""><b>Интернет-магазин</b><small>Смотреть →</small></a>
+      <a class="w" href="https://jel.kz/ru/cases/alaber"><img src="img/alaber.jpg" alt=""><b>Alaber: интернет-магазин</b><small>Смотреть →</small></a>
     </div>
 
-    <div class="next"><b>Следующий шаг</b>Короткий бриф на 30 минут. После него пришлём скелет первой кампании, концепт-кадры в вашем стиле и смету.</div>
+    <div class="next"><b>Следующий шаг</b>Короткий бриф на 30 минут. После него JEL Labs пришлёт скелет первой кампании, концепт-кадры в вашем стиле и смету.<br><span style="opacity:.9">jel.labskz@gmail.com · +7 701 705 87 18 · jel.kz</span></div>
   </div>
-</section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 </body>
 </html>

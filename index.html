@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="utf-8">
-<title>Как мы работаем</title>
+<title>JEL Labs — портфолио</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -52,15 +52,65 @@
   .card b { display:block; font-size:9pt; margin-top:4px; line-height:1.2; }
   .card small { display:block; color:var(--muted); font-size:7.6pt; line-height:1.3; margin-top:1px; }
   .card .t { color:var(--acc); font-size:7pt; font-weight:800; text-transform:uppercase; letter-spacing:.08em; }
+
+  @media screen {
+    html, body { background:var(--paper); }
+    .page { width:100%; height:auto; overflow:visible; }
+    .page + .page { margin-top:0; }
+    .body, .p2, .pad { max-width:1180px; margin:0 auto; padding:56px 32px 24px; }
+    h1 { font-size:clamp(40px, 6.5vw, 88px); }
+    h2 { font-size:clamp(22px, 2.4vw, 32px); }
+    body { font-size:16px; }
+    .step, .fact, .o, .card small, .w b { font-size:14px; }
+    .step b, .card b { font-size:16px; }
+  }
+  @media screen and (max-width: 760px) {
+    .body, .p2, .pad { padding:36px 16px 16px; }
+    .steps, .facts { grid-template-columns:1fr 1fr !important; }
+    .cols, .saw, .offer, .pk, .reel, .hero .side { grid-template-columns:1fr !important; }
+    .grid, .works { grid-template-columns:1fr 1fr !important; }
+    .strip { grid-template-columns:1fr 1fr !important; }
+    .frames { grid-template-columns:1fr !important; }
+    .frames img { height:auto !important; aspect-ratio:16/9; }
+    .head2 { flex-direction:column; align-items:flex-start; gap:6px; }
+  }
+
+  @media screen {
+    .hero { height:88vh; min-height:520px; }
+    .hero .in { left:max(32px, calc((100% - 1180px)/2 + 32px)); right:32px; bottom:56px; }
+    .hero p { max-width:620px; font-size:18px; }
+    .btn { font-size:15px; padding:12px 22px; }
+    .strip img { height:16vw; }
+    .reel img { min-height:340px; }
+    .reel b { font-size:28px; }
+  }
+  @media screen and (max-width: 760px) {
+    .hero .in { left:16px; right:16px; bottom:28px; }
+    .strip img { height:28vw; }
+    .reel img { min-height:200px; }
+  }
+
+  .brandbar { position:absolute; z-index:2; top:0; left:0; right:0; display:flex; justify-content:space-between; align-items:center; padding:9mm 14mm; color:#fff; }
+  .logo { display:flex; align-items:center; gap:9px; font-weight:800; font-size:14pt; letter-spacing:-.3px; }
+  .logo img { height:28px; width:auto; display:block; }
+  .brandbar .site { font-size:9pt; font-weight:600; opacity:.85; }
+  .foot { position:absolute; left:14mm; right:14mm; bottom:8mm; display:flex; justify-content:space-between; align-items:center; font-size:8pt; color:var(--muted); border-top:1px solid #ddd8cd; padding-top:3mm; }
+  .foot .logo { font-size:10pt; color:var(--ink); gap:6px; }
+  .foot .logo img { height:18px; }
+  @media screen {
+    .brandbar { padding:24px max(32px, calc((100% - 1180px)/2 + 32px)); }
+    .foot { position:static; max-width:1116px; margin:40px auto 0; padding:20px 0 40px; flex-wrap:wrap; gap:10px; font-size:14px; }
+  }
+  @media screen and (max-width:760px) { .brandbar { padding:16px; } .foot { margin:24px 16px 0; } }
 </style>
 </head>
 <body>
 
 <section class="page">
-  <div class="hero"><div class="in">
-    <div class="kicker">AI-фильмы · реклама · анимация · 3D · сайты</div>
+  <div class="hero"><div class="brandbar"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><a class="site" href="https://jel.kz">jel.kz</a></div><div class="in">
+    <div class="kicker">JEL Labs · креативная AI-лаборатория · Алматы</div>
     <h1>Делаем кино<br>и рекламу с AI</h1>
-    <p>Режиссура, сценарий, 3D, монтаж, звук и разработка — всё в одной команде. От идеи до готового файла проект не уходит на сторону и не теряется между подрядчиками.</p>
+    <p>JEL Labs делает AI-фильмы, рекламу, анимацию, 3D и сайты. Режиссура, сценарий, 3D, монтаж, звук и разработка — всё в одной команде. От идеи до готового файла проект не уходит на сторону и не теряется между подрядчиками.</p>
     <div class="btns">
       <a class="btn p" href="https://www.youtube.com/watch?v=JndkVmIgBPU">▶ Шоурил 2026</a>
       <a class="btn s" href="https://www.youtube.com/watch?v=jt35L7mphVM">▶ RESTORED — новый фильм</a>
@@ -105,14 +155,14 @@
       </div>
     </div>
   </div>
-</section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 <section class="page">
   <div class="p2">
     <div class="head2"><h2>Работы</h2><span class="kicker" style="color:var(--muted)">Нажмите на проект, чтобы посмотреть</span></div>
 
     <a class="reel" href="https://www.youtube.com/watch?v=JndkVmIgBPU">
-      <img src="img/showreel-crop.jpg" alt="">
+      <img src="img/showreel.jpg" alt="">
       <div><span class="t" style="color:var(--acc);font-weight:800;font-size:7.5pt;letter-spacing:.1em">ШОУРИЛ 2026</span><b>Лучшие кадры наших AI-фильмов за год</b><span style="opacity:.8">Смотреть на YouTube →</span></div>
     </a>
 
@@ -121,17 +171,17 @@
       <a class="card" href="https://www.youtube.com/watch?v=p4XkdKu3bMo"><img src="img/made-for-you.jpg" alt=""><span class="t">Анимационный фильм</span><b>«Сделано для тебя»</b><small>11 минут без единого слова: отец и дочь, 15 лет одной семьи.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/family-archive-film"><img src="img/family-archive-film.jpg" alt=""><span class="t">Фильм-подарок</span><b>Семейный архив в движении</b><small>Оживлённые фото и голоса близких — к свадьбе.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/aitzhan"><img src="img/aitzhan.jpg" alt=""><span class="t">Документальное кино</span><b>«Айтжан. Мұра»</b><small>Персонажи, сцены и режиссёрский шотлист.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><span class="t">Сайт + 7 фильмов</span><b>Инженерная компания</b><small>Сайт на трёх языках и серия промышленных фильмов.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><span class="t">3D и моушн</span><b>Солнечная электростанция</b><small>Фильм для горнодобывающей компании.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/kazakhmys-shift-camp"><img src="img/kazakhmys-shift-camp.jpg" alt=""><span class="t">3D-презентация</span><b>Вахтовый посёлок</b><small>Генплан, общежитие, столовая, доступ по RFID-карте.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><span class="t">AI-персонажи</span><b>Каталог героев для рекламы</b><small>Синтетические персонажи и сцены для рекламных концептов.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/get2gear"><img src="img/get2gear.jpg" alt=""><span class="t">Сайт + 7 фильмов</span><b>GET2GEAR</b><small>Сайт на трёх языках и серия промышленных фильмов.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/kengir-solar-plant"><img src="img/kengir-solar-plant.jpg" alt=""><span class="t">3D и моушн</span><b>Солнечная станция Кенгир</b><small>Фильм для Kazakhmys.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/kazakhmys-shift-camp"><img src="img/kazakhmys-shift-camp.jpg" alt=""><span class="t">3D-презентация</span><b>Вахтовый посёлок Kazakhmys</b><small>Генплан, общежитие, столовая, доступ по RFID-карте.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/entrine"><img src="img/entrine.jpg" alt=""><span class="t">AI-персонажи</span><b>ENTRINE</b><small>Синтетические персонажи и сцены для рекламных концептов.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/skell"><img src="img/skell.jpg" alt=""><span class="t">Своя разработка</span><b>Skell</b><small>Тёмное фэнтези: мир, персонажи, визуальный стиль.</small></a>
       <a class="card" href="https://jel.kz/ru/cases/metamorphic"><img src="img/metamorphic.jpg" alt=""><span class="t">3D / VR</span><b>Metamorphic</b><small>Музыкальный альбом как интерактивные миры в браузере.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/alaber"><img src="img/alaber.jpg" alt=""><span class="t">Интернет-магазин</span><b>Магазин электроники</b><small>Каталог дистрибьюторов собирается сам каждую ночь.</small></a>
-      <a class="card" href="https://jel.kz/ru/cases/ostara"><img src="img/ostara.jpg" alt=""><span class="t">Сайт</span><b>Промышленная группа</b><small>Многоязычный сайт с моушн-дизайном.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/alaber"><img src="img/alaber.jpg" alt=""><span class="t">Интернет-магазин</span><b>Alaber</b><small>Каталог дистрибьюторов собирается сам каждую ночь.</small></a>
+      <a class="card" href="https://jel.kz/ru/cases/ostara"><img src="img/ostara.jpg" alt=""><span class="t">Сайт</span><b>Ostara Group</b><small>Многоязычный сайт с моушн-дизайном.</small></a>
     </div>
   </div>
-</section>
+<div class="foot"><div class="logo"><img src="img/logo.svg" alt="">JEL Labs</div><span><a href="https://jel.kz">jel.kz</a> · jel.labskz@gmail.com · <a href="https://wa.me/77017058718">+7 701 705 87 18</a></span></div></section>
 
 </body>
 </html>
